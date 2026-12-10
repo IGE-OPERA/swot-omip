@@ -11,7 +11,7 @@ Here, we explain how to prepare your dataset for this project.
 > If you contribute with more than 1 year, please prepared one dataset for each year
 >
 
-2. Interpolate your simulation outputs onto SWOT grid, using [Synthocean](https://github.com/Amine-ouhechou/synthocean).
+2. Interpolate your simulation outputs onto SWOT grid, using [Synthocean](https://github.com/IGE-OPERA/synthocean) ([DOI: 10.5281/zenodo.25061580](https://doi.org/10.5281/zenodo.25061580)).
    - When interpolating the SWOT grid, if the year 2024 is not available, assume that the selected year corresponds to 2024 (using the dates closest to SWOT)
 > [!IMPORTANT]  
 > To avoid spectral artifacts when using synthocean, please select the **scipy** interpolation option (**scipy_interpolation**).
