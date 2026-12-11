@@ -13,7 +13,7 @@ This repository serves three purposes:
 
 1. **A collaboration protocol** — A structured framework for the community to contribute ocean model outputs and jointly assess seas surface height variability using SWOT altimeter data. The protocol covers terms of use, data requirements, and contribution workflows coordinated openly through GitHub.
 
-2. **A workflow for generating and sharing pseudo-SWOT data** — Step-by-step instructions for interpolating ocean model outputs onto the SWOT satellite grid using [Synthocean](https://github.com/Amine-ouhechou/synthocean), and for submitting the resulting pseudo-SWOT datasets via a standardised format and metadata schema.
+2. **A workflow for generating and sharing pseudo-SWOT data** — Step-by-step instructions for interpolating ocean model outputs onto the SWOT satellite grid using [Synthocean](https://github.com/IGE-OPERA/synthocean) ([DOI: 10.5281/zenodo.25061580](https://doi.org/10.5281/zenodo.25061580)), and for submitting the resulting pseudo-SWOT datasets via a standardised format and metadata schema.
 
 3. **Analysis codes and metrics** — Ready-to-use notebooks and scripts for computing wavenumber spectra and other diagnostics from both SWOT observations and simulated pseudo-SWOT data (see [`_processing/`](./_processing/)).
 
@@ -42,7 +42,7 @@ Ocean model output  →  Synthocean interpolation  →  Pseudo-SWOT dataset  →
 ```
 
 1. **Contributors** run their ocean model and prepare the outputs.
-2. Model outputs are **interpolated onto the SWOT grid** using [Synthocean](https://github.com/Amine-ouhechou/synthocean) (see [processing instructions](./_collaboration/processing-instructions.md)).
+2. Model outputs are **interpolated onto the SWOT grid** using [Synthocean](https://github.com/IGE-OPERA/synthocean) (see [processing instructions](./_collaboration/processing-instructions.md)).
 3. The resulting **pseudo-SWOT datasets** are shared via an S3 endpoint, with metadata submitted through GitHub (see [submission instructions](./_collaboration/submission-instructions.md)).
 4. The **analysis codes** compute wavenumber spectra and other metrics from both the real SWOT and pseudo-SWOT data (see [`_processing/`](./_processing/)).
 
